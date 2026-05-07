@@ -1,0 +1,1614 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#185E20" />
+    <meta
+      name="description"
+      content="Персональный сайт-резюме и портфолио: редактор / копирайтер / UX-редактор. Жаркова Александра Андреевна."
+    />
+    <title>Жаркова Александра Андреевна — редактор / копирайтер / UX-редактор</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --bg: #fbfafc;
+        --surface: #ffffff;
+        --surface-2: #f6f4f9;
+        --text: #0b0f0c;
+        --muted: #3b3f46;
+        --muted-2: #666a72;
+        --line: rgba(11, 15, 12, 0.12);
+        --shadow: 0 18px 40px rgba(11, 15, 12, 0.08);
+        --accent: #5f2a6e;
+        --accent-2: rgba(95, 42, 110, 0.12);
+        --accent-green: #185e20;
+        --radius: 18px;
+        --radius-sm: 12px;
+        --container: 1120px;
+        --header-h: 72px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        font-family:
+          Inter,
+          system-ui,
+          -apple-system,
+          Segoe UI,
+          Roboto,
+          Arial,
+          "Noto Sans",
+          "Helvetica Neue",
+          sans-serif;
+        line-height: 1.55;
+        color: var(--text);
+        background: var(--bg);
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .skip-link {
+        position: absolute;
+        left: 12px;
+        top: 12px;
+        padding: 10px 12px;
+        border-radius: 999px;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        box-shadow: var(--shadow);
+        transform: translateY(-140%);
+        transition: transform 160ms ease;
+        z-index: 1000;
+      }
+      .skip-link:focus {
+        transform: translateY(0);
+        outline: none;
+      }
+
+      .container {
+        max-width: var(--container);
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      header.site-header {
+        position: sticky;
+        top: 0;
+        z-index: 60;
+        background: rgba(255, 255, 255, 0.82);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(11, 15, 12, 0.08);
+      }
+      .header-inner {
+        height: var(--header-h);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        min-width: 200px;
+      }
+      .brand-mark {
+        width: 34px;
+        height: 34px;
+        border-radius: 12px;
+        background: radial-gradient(80% 80% at 30% 30%, rgba(95, 42, 110, 0.18), transparent 55%),
+          linear-gradient(135deg, rgba(95, 42, 110, 0.18), rgba(11, 15, 12, 0.02));
+        border: 1px solid rgba(95, 42, 110, 0.22);
+      }
+      .brand-title {
+        display: grid;
+        gap: 2px;
+      }
+      .brand-title strong {
+        font-size: 14px;
+        letter-spacing: -0.02em;
+      }
+      .brand-title span {
+        font-size: 12px;
+        color: var(--muted-2);
+      }
+
+      nav.primary-nav {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px;
+        border-radius: 999px;
+        border: 1px solid rgba(11, 15, 12, 0.08);
+        background: rgba(255, 255, 255, 0.72);
+      }
+      .nav-links a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px 12px;
+        border-radius: 999px;
+        font-size: 13px;
+        color: var(--muted);
+        white-space: nowrap;
+        transition:
+          background 160ms ease,
+          color 160ms ease,
+          box-shadow 160ms ease;
+      }
+      .nav-links a:hover {
+        background: rgba(95, 42, 110, 0.08);
+        color: var(--text);
+      }
+
+      .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .icon-btn {
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+        border: 1px solid rgba(11, 15, 12, 0.12);
+        background: var(--surface);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--text);
+        transition:
+          transform 160ms ease,
+          border-color 160ms ease,
+          box-shadow 160ms ease;
+      }
+      .icon-btn:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 10px 20px rgba(11, 15, 12, 0.08);
+        border-color: rgba(95, 42, 110, 0.24);
+      }
+      .icon-btn:focus-visible {
+        outline: 3px solid rgba(95, 42, 110, 0.22);
+        outline-offset: 2px;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 12px 16px;
+        border-radius: 999px;
+        border: 1px solid rgba(11, 15, 12, 0.14);
+        background: var(--surface);
+        color: var(--text);
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        transition:
+          transform 160ms ease,
+          background 160ms ease,
+          border-color 160ms ease,
+          box-shadow 160ms ease;
+      }
+      .btn:hover {
+        transform: translateY(-1px);
+        border-color: rgba(95, 42, 110, 0.24);
+        box-shadow: 0 12px 24px rgba(11, 15, 12, 0.10);
+      }
+      .btn:focus-visible {
+        outline: 3px solid rgba(95, 42, 110, 0.22);
+        outline-offset: 2px;
+      }
+      .btn.primary {
+        background: var(--accent);
+        border-color: rgba(95, 42, 110, 0.55);
+        color: #ffffff;
+      }
+      .btn.primary:hover {
+        background: #562764;
+        box-shadow: 0 14px 28px rgba(95, 42, 110, 0.22);
+      }
+      .btn.ghost {
+        background: rgba(95, 42, 110, 0.06);
+        border-color: rgba(95, 42, 110, 0.18);
+        color: var(--text);
+      }
+
+      main {
+        display: block;
+      }
+      section {
+        scroll-margin-top: calc(var(--header-h) + 18px);
+      }
+
+      .hero {
+        padding: 44px 0 28px;
+        position: relative;
+      }
+      .hero::before {
+        content: "";
+        position: absolute;
+        inset: -120px -20px auto -20px;
+        height: 360px;
+        background:
+          radial-gradient(900px 260px at 20% 40%, rgba(95, 42, 110, 0.10), transparent 55%),
+          radial-gradient(720px 260px at 80% 20%, rgba(11, 15, 12, 0.06), transparent 55%);
+        pointer-events: none;
+        z-index: -1;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.45fr 0.55fr;
+        gap: 24px;
+        align-items: start;
+      }
+
+      .hero-card {
+        border: 1px solid rgba(11, 15, 12, 0.10);
+        border-radius: var(--radius);
+        background: rgba(255, 255, 255, 0.8);
+        box-shadow: 0 14px 34px rgba(11, 15, 12, 0.08);
+        overflow: hidden;
+      }
+      .hero-card-inner {
+        padding: 30px;
+      }
+      .kicker {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 13px;
+        color: var(--muted-2);
+      }
+      .dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 999px;
+        background: var(--accent);
+        box-shadow: 0 0 0 6px rgba(95, 42, 110, 0.12);
+      }
+      h1 {
+        margin: 12px 0 10px;
+        font-size: clamp(30px, 4.1vw, 44px);
+        line-height: 1.08;
+        letter-spacing: -0.03em;
+      }
+      .subtitle {
+        font-size: 16px;
+        color: var(--muted);
+        margin: 0;
+        max-width: 62ch;
+      }
+      .hero-actions {
+        margin-top: 18px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .meta-row {
+        margin-top: 22px;
+        padding-top: 18px;
+        border-top: 1px solid rgba(11, 15, 12, 0.08);
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+      .meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 12px;
+        align-items: center;
+        color: var(--muted-2);
+        font-size: 13px;
+      }
+      .meta a {
+        color: var(--text);
+        border-bottom: 1px solid rgba(95, 42, 110, 0.18);
+        transition: border-color 160ms ease;
+      }
+      .meta a:hover {
+        border-color: rgba(95, 42, 110, 0.55);
+      }
+
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 10px;
+        border-radius: 999px;
+        border: 1px solid rgba(95, 42, 110, 0.18);
+        background: rgba(95, 42, 110, 0.06);
+        color: var(--text);
+        font-size: 13px;
+      }
+      .pill strong {
+        font-weight: 600;
+      }
+
+      .photo {
+        border-radius: var(--radius);
+        border: 1px solid rgba(11, 15, 12, 0.10);
+        background: rgba(255, 255, 255, 0.66);
+        min-height: 318px;
+        position: relative;
+        overflow: hidden;
+      }
+      .photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+      .photo .frame {
+        position: absolute;
+        inset: 16px;
+        border-radius: calc(var(--radius) - 6px);
+        border: 1px solid rgba(11, 15, 12, 0.10);
+        background: rgba(255, 255, 255, 0.66);
+        display: none;
+        place-items: center;
+        padding: 18px;
+        text-align: center;
+      }
+      .photo[data-missing="true"] .frame {
+        display: grid;
+      }
+      .photo .frame strong {
+        font-size: 14px;
+        letter-spacing: -0.01em;
+      }
+      .photo .frame span {
+        display: block;
+        margin-top: 6px;
+        font-size: 12px;
+        color: var(--muted-2);
+      }
+
+      .photo.soft {
+        min-height: 240px;
+      }
+      .photo.soft::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(180deg, rgba(11, 15, 12, 0.0), rgba(11, 15, 12, 0.28));
+        pointer-events: none;
+      }
+
+      .section {
+        padding: 34px 0;
+      }
+      .section-header {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 18px;
+        margin-bottom: 16px;
+      }
+      .section-title {
+        margin: 0;
+        font-size: 22px;
+        letter-spacing: -0.02em;
+      }
+      .section-note {
+        margin: 0;
+        font-size: 13px;
+        color: var(--muted-2);
+        max-width: 62ch;
+      }
+
+      .card {
+        border: 1px solid rgba(11, 15, 12, 0.10);
+        border-radius: var(--radius);
+        background: var(--surface);
+        box-shadow: 0 10px 22px rgba(11, 15, 12, 0.06);
+      }
+      .card.soft {
+        background: linear-gradient(180deg, rgba(24, 94, 32, 0.04), rgba(255, 255, 255, 0.0));
+      }
+      .card-inner {
+        padding: 22px;
+      }
+
+      .grid {
+        display: grid;
+        gap: 14px;
+      }
+      .grid.cols-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .grid.cols-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .badge-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 10px 0 0;
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 7px 10px;
+        border-radius: 999px;
+        border: 1px solid rgba(11, 15, 12, 0.12);
+        background: rgba(255, 255, 255, 0.75);
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .badge .mini {
+        width: 6px;
+        height: 6px;
+        border-radius: 999px;
+        background: rgba(95, 42, 110, 0.75);
+      }
+
+      .dash-list {
+        margin: 12px 0 0;
+        padding: 0;
+        list-style: none;
+        display: grid;
+        gap: 8px;
+        color: var(--muted);
+      }
+      .dash-list li {
+        position: relative;
+        padding-left: 18px;
+      }
+      .dash-list li::before {
+        content: "—";
+        position: absolute;
+        left: 0;
+        top: 0;
+        color: rgba(95, 42, 110, 0.85);
+      }
+
+      .competency-title {
+        margin: 0;
+        font-size: 16px;
+        letter-spacing: -0.02em;
+      }
+      .competency-sub {
+        margin: 8px 0 0;
+        color: var(--muted-2);
+        font-size: 13px;
+      }
+
+      .timeline {
+        position: relative;
+        padding-left: 18px;
+      }
+      .timeline::before {
+        content: "";
+        position: absolute;
+        left: 6px;
+        top: 6px;
+        bottom: 6px;
+        width: 1px;
+        background: rgba(11, 15, 12, 0.12);
+      }
+      .timeline-item {
+        position: relative;
+        padding: 18px 0 18px 18px;
+      }
+      .timeline-item::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 26px;
+        width: 12px;
+        height: 12px;
+        border-radius: 999px;
+        background: var(--accent);
+        box-shadow: 0 0 0 6px rgba(95, 42, 110, 0.12);
+      }
+      .role {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      .role h3 {
+        margin: 0;
+        font-size: 16px;
+        letter-spacing: -0.02em;
+      }
+      .role .period {
+        font-size: 13px;
+        color: var(--muted-2);
+        white-space: nowrap;
+      }
+      .role .where {
+        margin: 6px 0 0;
+        font-size: 13px;
+        color: var(--muted-2);
+      }
+      .role .desc {
+        margin: 12px 0 0;
+        color: var(--muted);
+      }
+
+      .portfolio-card {
+        position: relative;
+        overflow: hidden;
+        transition:
+          transform 160ms ease,
+          box-shadow 160ms ease,
+          border-color 160ms ease;
+      }
+      .portfolio-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 18px 40px rgba(11, 15, 12, 0.10);
+        border-color: rgba(95, 42, 110, 0.22);
+      }
+      .portfolio-top {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      .portfolio-title {
+        margin: 0;
+        font-size: 16px;
+        letter-spacing: -0.02em;
+      }
+      .work-type {
+        font-size: 12px;
+        color: var(--muted-2);
+        border: 1px solid rgba(11, 15, 12, 0.12);
+        background: rgba(255, 255, 255, 0.8);
+        padding: 7px 10px;
+        border-radius: 999px;
+        white-space: nowrap;
+      }
+      .portfolio-body {
+        margin-top: 10px;
+        color: var(--muted);
+        font-size: 13px;
+        display: grid;
+        gap: 10px;
+      }
+      .kv {
+        display: grid;
+        gap: 4px;
+      }
+      .kv strong {
+        font-size: 12px;
+        color: var(--muted-2);
+        font-weight: 600;
+        letter-spacing: 0.01em;
+        text-transform: uppercase;
+      }
+      .kv span {
+        font-size: 13px;
+        color: var(--muted);
+      }
+      .portfolio-actions {
+        margin-top: 14px;
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .split {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+      }
+      .list-card h3 {
+        margin: 0;
+        font-size: 15px;
+        letter-spacing: -0.02em;
+      }
+      .list-card .dash-list {
+        margin-top: 10px;
+      }
+
+      .tag-cloud {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 12px;
+        border-radius: 999px;
+        border: 1px solid rgba(11, 15, 12, 0.12);
+        background: rgba(255, 255, 255, 0.7);
+        color: var(--muted);
+        font-weight: 600;
+        font-size: 13px;
+        transition:
+          transform 160ms ease,
+          border-color 160ms ease,
+          box-shadow 160ms ease;
+      }
+      .tag:hover {
+        transform: translateY(-1px);
+        border-color: rgba(95, 42, 110, 0.22);
+        box-shadow: 0 12px 24px rgba(11, 15, 12, 0.08);
+      }
+
+      .cta {
+        padding: 28px 0 54px;
+      }
+      .cta-box {
+        border-radius: calc(var(--radius) + 4px);
+        border: 1px solid rgba(95, 42, 110, 0.18);
+        background:
+          radial-gradient(700px 260px at 20% 30%, rgba(95, 42, 110, 0.10), transparent 60%),
+          linear-gradient(180deg, rgba(95, 42, 110, 0.06), rgba(255, 255, 255, 0.0));
+        box-shadow: 0 18px 40px rgba(11, 15, 12, 0.08);
+      }
+      .cta-inner {
+        padding: 26px;
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 18px;
+        align-items: center;
+      }
+      .cta-inner h2 {
+        margin: 0;
+        font-size: 22px;
+        letter-spacing: -0.02em;
+      }
+      .cta-inner p {
+        margin: 10px 0 0;
+        color: var(--muted);
+        max-width: 70ch;
+      }
+      .cta-actions {
+        display: grid;
+        gap: 10px;
+        justify-items: end;
+      }
+      .contact-grid {
+        display: grid;
+        gap: 10px;
+        justify-items: end;
+        color: var(--muted-2);
+        font-size: 13px;
+      }
+
+      footer {
+        border-top: 1px solid rgba(11, 15, 12, 0.08);
+        padding: 18px 0 30px;
+        color: var(--muted-2);
+        font-size: 13px;
+      }
+      .foot {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      /* Mobile nav */
+      @media (max-width: 940px) {
+        .hero-grid {
+          grid-template-columns: 1fr;
+        }
+        .photo {
+          min-height: 240px;
+        }
+        .grid.cols-3 {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .cta-inner {
+          grid-template-columns: 1fr;
+        }
+        .cta-actions,
+        .contact-grid {
+          justify-items: start;
+        }
+      }
+
+      @media (max-width: 720px) {
+        :root {
+          --header-h: 64px;
+        }
+        .brand {
+          min-width: auto;
+        }
+        .nav-links {
+          display: none;
+        }
+        nav.primary-nav[data-open="true"] .nav-links {
+          display: grid;
+          position: absolute;
+          left: 20px;
+          right: 20px;
+          top: calc(var(--header-h) - 6px);
+          padding: 12px;
+          border-radius: 16px;
+          background: rgba(255, 255, 255, 0.98);
+          box-shadow: 0 18px 40px rgba(11, 15, 12, 0.14);
+          border: 1px solid rgba(11, 15, 12, 0.10);
+          gap: 6px;
+        }
+        nav.primary-nav[data-open="true"] .nav-links a {
+          justify-content: flex-start;
+          border-radius: 12px;
+          padding: 12px 12px;
+        }
+        .grid.cols-2,
+        .grid.cols-3,
+        .split {
+          grid-template-columns: 1fr;
+        }
+        .hero-card-inner {
+          padding: 22px;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        .btn,
+        .icon-btn,
+        .nav-links a,
+        .portfolio-card,
+        .tag,
+        .skip-link {
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#content">Перейти к содержанию</a>
+
+    <header class="site-header" role="banner">
+      <div class="container">
+        <div class="header-inner">
+          <a class="brand" href="#top" aria-label="На главную">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-title">
+              <strong>Жаркова Александра</strong>
+              <span>Редактор / копирайтер / UX-редактор</span>
+            </span>
+          </a>
+
+          <nav class="primary-nav" aria-label="Навигация по разделам" data-open="false">
+            <div class="nav-links" id="navLinks">
+              <a href="#about">Обо мне</a>
+              <a href="#skills">Компетенции</a>
+              <a href="#experience">Опыт</a>
+              <a href="#portfolio">Портфолио</a>
+              <a href="#education">Образование</a>
+              <a href="#contacts">Контакты</a>
+            </div>
+          </nav>
+
+          <div class="nav-actions">
+            <a class="btn ghost" href="#contacts">Связаться</a>
+            <button
+              class="icon-btn"
+              type="button"
+              aria-label="Открыть меню"
+              aria-controls="navLinks"
+              aria-expanded="false"
+              data-nav-toggle
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M4 7H20M4 12H20M4 17H20"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="content" role="main">
+      <section class="hero" id="top" aria-label="Первый экран">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-card">
+              <div class="hero-card-inner">
+                <div class="kicker">
+                  <span class="dot" aria-hidden="true"></span>
+                  <span>Ищу фриланс / удаленную проектную работу онлайн</span>
+                </div>
+
+                <h1>Жаркова Александра Андреевна</h1>
+                <p class="subtitle">
+                  Пишу и редактирую тексты, которые помогают бизнесу объяснять сложное простыми
+                  словами, вести пользователя по сценарию и подталкивать к действию без манипуляций и
+                  «воды».
+                </p>
+
+                <div class="hero-actions">
+                  <a class="btn primary" href="#portfolio">Посмотреть портфолио</a>
+                  <a class="btn" href="#contacts">Связаться</a>
+                </div>
+
+                <div class="meta-row" aria-label="Контакты и формат работы">
+                  <div class="meta">
+                    <span class="pill"><strong>Телефон:</strong> +7 982 204-32-14</span>
+                    <span class="pill">
+                      <strong>Email:</strong>
+                      <a href="mailto:zharkovaa_al@mail.ru">zharkovaa_al@mail.ru</a>
+                    </span>
+                    <span class="pill"><strong>Город:</strong> Тюмень</span>
+                    <span class="pill"><strong>Формат:</strong> фриланс / удаленно</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <aside class="photo" aria-label="Фото на главном экране" data-photo>
+              <img src="assets/hero.jpg" alt="Портрет специалиста" loading="eager" />
+              <div class="frame" aria-hidden="true">
+                <div>
+                  <strong>Если фото не отображается</strong>
+                  <span>Положите файл в assets/hero.jpg рядом с index.html</span>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about" aria-label="О специалисте">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">О специалисте</h2>
+            <p class="section-note">Коротко о подходе и том, как я работаю с задачами бизнеса</p>
+          </div>
+
+          <div class="card soft">
+            <div class="card-inner">
+              <p style="margin: 0; color: var(--muted); max-width: 92ch">
+                Пишу и редактирую тексты, которые помогают бизнесу: объясняют сложное простыми словами,
+                ведут пользователя по сценарию и аккуратно подталкивают к действию — без манипуляций и
+                «воды». Думаю пользовательским путем: прочитал → понял → сделал. Системно работаю с
+                правками и перевожу сложные темы в ясную структуру и человеческий язык.
+              </p>
+              <div class="badge-row" aria-label="Фокус направлений">
+                <span class="badge"><span class="mini" aria-hidden="true"></span>продуктовый текст</span>
+                <span class="badge"><span class="mini" aria-hidden="true"></span>редактура</span>
+                <span class="badge"><span class="mini" aria-hidden="true"></span>UX-микрокопи</span>
+                <span class="badge"><span class="mini" aria-hidden="true"></span>контент и SEO</span>
+                <span class="badge"><span class="mini" aria-hidden="true"></span>Tone of Voice</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top: 14px">
+            <div class="card-inner">
+              <div class="section-header" style="margin: 0 0 12px">
+                <h3 class="section-title" style="font-size: 16px; margin: 0">О проектах</h3>
+                <p class="section-note" style="margin: 0">
+                  Работаю на разных площадках: Дзен, Вконтакте, Телеграмм, Одноклассники. Пишу посты
+                  на разные темы, быстро подстраиваюсь под Tone of Voice проекта. Работаю в связке с
+                  дизайнером и проджектом, но базовые вещи в дизайне могу выполнять сама.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills" aria-label="Ключевые компетенции">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Ключевые компетенции</h2>
+            <p class="section-note">
+              Работаю с текстом как с инструментом: ясность, структура, сценарий, польза, результат
+            </p>
+          </div>
+
+          <div class="grid cols-2" style="align-items: stretch">
+            <article class="card">
+              <div class="card-inner">
+                <h3 class="competency-title">Редактура и копирайтинг под задачи бизнеса</h3>
+                <ul class="dash-list">
+                  <li>Пишу и редактирую лендинги, кейсы, статьи, соцсети, тексты для приложений, кнопки и пуши;</li>
+                  <li>редактирую чужие тексты: усиливаю структуру, убираю лишнее, делаю смысл и пользу заметными;</li>
+                  <li>работаю в связке с дизайнером и менеджментом: текст учитывает макет, формат и сроки;</li>
+                  <li>грамотно пишу: знаю правила орфографии, пунктуации и стилистики, знакома со стандартами Мильчина;</li>
+                  <li>работаю с Tone of Voice бренда и строю последовательные коммуникации.</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-inner">
+                <h3 class="competency-title">UX-редактура и продуктовый текст</h3>
+                <ul class="dash-list">
+                  <li>Проектирую текст как часть интерфейса: подсказки, ошибки, CTA, названия, онбординг, микрокопи;</li>
+                  <li>слежу за единым Tone of Voice и логикой сценария, чтобы пользователь не «спотыкался» на шагах.</li>
+                </ul>
+                <p class="competency-sub">Фокус: читаемость, микрологика, уменьшение ошибок и вопросов.</p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-inner">
+                <h3 class="competency-title">SEO и контент-маркетинг</h3>
+                <ul class="dash-list">
+                  <li>Собираю структуру статьи, делаю читабельные заголовки, «сшиваю» ключевые запросы без переспама;</li>
+                  <li>пишу так, чтобы текст был полезен человеку и понятен поиску: лид, подзаголовки, ответы на вопросы, вывод.</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-inner">
+                <h3 class="competency-title">ИИ-инструменты</h3>
+                <ul class="dash-list">
+                  <li>Применяю ИИ-инструменты для черновиков, идей, ресерча, сводок, альтернативных формулировок и проверки логики;</li>
+                  <li>для поиска по источникам и быстрых обзоров использую ассистенты с веб-поиском;</li>
+                  <li>для генерации визуалов под контент применяю генеративные инструменты изображений, например Sora.</li>
+                </ul>
+                <p class="competency-sub">Важно: ИИ ускоряет, но качество и ответственность остаются у редактора.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="card" style="margin-top: 14px">
+            <div class="card-inner">
+              <div class="badge-row" aria-label="Сферы и форматы">
+                <span class="badge"><span class="mini" aria-hidden="true"></span>SEO и контент-маркетинг</span>
+                <span class="badge"><span class="mini" aria-hidden="true"></span>SMM и контент для соцсетей</span>
+                <span class="badge"><span class="mini" aria-hidden="true"></span>Tone of Voice</span>
+                <span class="badge"><span class="mini" aria-hidden="true"></span>продуктовый текст</span>
+                <span class="badge"><span class="mini" aria-hidden="true"></span>копирайтинг</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience" aria-label="Опыт работы">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Опыт работы</h2>
+            <p class="section-note">Опыт в агентстве, медиа и сервисной роли: тексты, редактура, сценарии</p>
+          </div>
+
+          <div class="card">
+            <div class="card-inner">
+              <div class="timeline">
+                <div class="timeline-item">
+                  <div class="role">
+                    <h3>Креативное агентство FOL&apos;GA — копирайтер</h3>
+                    <span class="period">Октябрь 2024 — настоящее время</span>
+                  </div>
+                  <div class="where">Тюмень / удаленно</div>
+                  <p class="desc">
+                    Пишу тексты для соцсетей, SEO-статьи, статьи для СМИ, тексты для сайтов и лендингов, в том числе UX-тексты.
+                    Готовлю сценарии для нейрокомикса, рекламные ролики, дайджесты, fact-листы, email-рассылки, афиши и субтитры.
+                    Адаптирую текст под формат, задачу, Tone of Voice проекта и аудиторию.
+                  </p>
+                </div>
+
+                <div class="timeline-item">
+                  <div class="role">
+                    <h3>Региональный журнал proЛУЧШЕЕ — журналист / редактор</h3>
+                    <span class="period">Июнь 2024 — настоящее время</span>
+                  </div>
+                  <div class="where">Нефтеюганск / удаленно</div>
+                  <p class="desc">
+                    Пишу тексты для нескольких рубрик: книги, фильмы и сериалы, lifestyle, технологии и нейросети, развлекательные форматы.
+                    Редактирую материалы, беру интервью для статей, пишу короткие рекламные интеграции и концепции.
+                  </p>
+                </div>
+
+                <div class="timeline-item">
+                  <div class="role">
+                    <h3>Т-Банк — специалист</h3>
+                    <span class="period">Июнь 2023 — август 2023</span>
+                  </div>
+                  <p class="desc">
+                    Консультировала клиентов по продуктам и услугам банка, быстро находила решения для их запросов и ясно объясняла сложные вопросы простым языком.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="portfolio" aria-label="Портфолио">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Портфолио</h2>
+            <p class="section-note">Ссылки открываются в новом окне, в каждой карточке указана тема или кейс</p>
+          </div>
+
+          <div class="grid cols-3">
+            <article class="card portfolio-card">
+              <div class="card-inner">
+                <div class="portfolio-top">
+                  <h3 class="portfolio-title">Тюменский кампус</h3>
+                  <span class="work-type">редактура / статьи / SMM</span>
+                </div>
+                <div class="portfolio-body">
+                  <div class="kv"><strong>Тема</strong><span>Редактура сайта проекта</span></div>
+                  <div class="kv"><strong>Задача</strong><span>Упаковать информацию о проекте так, чтобы она читалась быстро и ясно.</span></div>
+                  <div class="kv"><strong>Что сделано</strong><span>Редактура сайта, статьи и посты под Tone of Voice проекта.</span></div>
+                  <div class="kv"><strong>Как пришла к этому</strong><span>Собрала структуру, выровняла терминологию, проверила логику сценариев и подчистила формулировки под цель.</span></div>
+                </div>
+                <div class="portfolio-actions">
+                  <a class="btn" href="https://тюменскийкампус.рф/" target="_blank" rel="noopener noreferrer">
+                    Смотреть: сайт
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card portfolio-card">
+              <div class="card-inner">
+                <div class="portfolio-top">
+                  <h3 class="portfolio-title">Тюменский кампус</h3>
+                  <span class="work-type">статья</span>
+                </div>
+                <div class="portfolio-body">
+                  <div class="kv"><strong>Тема</strong><span>«Как стать активным участником городской и университетской жизни»</span></div>
+                  <div class="kv"><strong>Задача</strong><span>Объяснить, как вовлекаться в проекты простым языком и по шагам.</span></div>
+                  <div class="kv"><strong>Что сделано</strong><span>Структура, логика шагов, редактура и вычитка.</span></div>
+                  <div class="kv"><strong>Как пришла к этому</strong><span>Собрала путь читателя «прочитал → понял → сделал», разложила материал на блоки и убрала лишнее.</span></div>
+                </div>
+                <div class="portfolio-actions">
+                  <a
+                    class="btn"
+                    href="https://vk.com/@tyumen_campus-kak-stat-aktivnym-uchastnikom-gorodskoi-i-universitetskoi-zh"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Смотреть работу
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card portfolio-card">
+              <div class="card-inner">
+                <div class="portfolio-top">
+                  <h3 class="portfolio-title">Тюменский кампус</h3>
+                  <span class="work-type">статья</span>
+                </div>
+                <div class="portfolio-body">
+                  <div class="kv"><strong>Тема</strong><span>«Как подготовиться к учебному году: шесть шагов к легкому старту»</span></div>
+                  <div class="kv"><strong>Задача</strong><span>Дать понятный план подготовки, который читатель сможет повторить.</span></div>
+                  <div class="kv"><strong>Что сделано</strong><span>Сценарий материала, структура, формулировки, редактура.</span></div>
+                  <div class="kv"><strong>Как пришла к этому</strong><span>Собрала шаги в логической последовательности и проверила, что каждый пункт отвечает на «что делать» и «зачем».</span></div>
+                </div>
+                <div class="portfolio-actions">
+                  <a
+                    class="btn"
+                    href="https://vk.com/@tyumen_campus-kak-podgotovitsya-k-uchebnomu-godu-shest-shagov-k-legkomu-st"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Смотреть работу
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card portfolio-card">
+              <div class="card-inner">
+                <div class="portfolio-top">
+                  <h3 class="portfolio-title">Тюменский кампус</h3>
+                  <span class="work-type">статья</span>
+                </div>
+                <div class="portfolio-body">
+                  <div class="kv"><strong>Тема</strong><span>«Город, который учит и трудоустраивает: почему будущее за …»</span></div>
+                  <div class="kv"><strong>Задача</strong><span>Показать ценность проекта через пользу для студентов и города.</span></div>
+                  <div class="kv"><strong>Что сделано</strong><span>Логика подачи, редактура, выравнивание тона и смысловых акцентов.</span></div>
+                  <div class="kv"><strong>Как пришла к этому</strong><span>Собрала ключевые тезисы, проверила причинно-следственные связки и упростила сложные места.</span></div>
+                </div>
+                <div class="portfolio-actions">
+                  <a
+                    class="btn"
+                    href="https://vk.com/@tyumen_campus-gorod-kotoryi-uchit-i-trudoustraivaet-pochemu-buduschee-za-t"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Смотреть работу
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card portfolio-card">
+              <div class="card-inner">
+                <div class="portfolio-top">
+                  <h3 class="portfolio-title">Тюменский кампус</h3>
+                  <span class="work-type">пост</span>
+                </div>
+                <div class="portfolio-body">
+                  <div class="kv"><strong>Кейс</strong><span>Пост про Гагаринский парк рядом с кампусом</span></div>
+                  <div class="kv"><strong>Задача</strong><span>Сделать пост живым и понятным, показать место как часть контекста проекта.</span></div>
+                  <div class="kv"><strong>Что сделано</strong><span>Сценарий текста, формулировки, редактура под формат ленты.</span></div>
+                  <div class="kv"><strong>Как пришла к этому</strong><span>Определила главный смысл, выбрала простой ритм и оставила только то, что работает на интерес читателя.</span></div>
+                </div>
+                <div class="portfolio-actions">
+                  <a
+                    class="btn"
+                    href="https://vk.com/wall-214385445_996"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Смотреть работу
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card portfolio-card">
+              <div class="card-inner">
+                <div class="portfolio-top">
+                  <h3 class="portfolio-title">Тюменский кампус</h3>
+                  <span class="work-type">пост</span>
+                </div>
+                <div class="portfolio-body">
+                  <div class="kv"><strong>Кейс</strong><span>Пост «Один вопрос молодому ученому»</span></div>
+                  <div class="kv"><strong>Задача</strong><span>Собрать короткий формат так, чтобы он читался легко и держал внимание.</span></div>
+                  <div class="kv"><strong>Что сделано</strong><span>Текст под формат рубрики, вычитка, выравнивание тона.</span></div>
+                  <div class="kv"><strong>Как пришла к этому</strong><span>Сфокусировалась на одном вопросе и одном выводе, чтобы смысл не расплывался.</span></div>
+                </div>
+                <div class="portfolio-actions">
+                  <a
+                    class="btn"
+                    href="https://vk.com/wall-214385445_993"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Смотреть работу
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card portfolio-card">
+              <div class="card-inner">
+                <div class="portfolio-top">
+                  <h3 class="portfolio-title">Тобольский многопрофильный техникум</h3>
+                  <span class="work-type">пост</span>
+                </div>
+                <div class="portfolio-body">
+                  <div class="kv"><strong>Кейс</strong><span>Рубрика «Научпоп» про Старый Новый год</span></div>
+                  <div class="kv"><strong>Задача</strong><span>Объяснить тему просто и интересно в формате соцсетей.</span></div>
+                  <div class="kv"><strong>Что сделано</strong><span>Сценарий поста, подбор формулировок, редактура под аудиторию.</span></div>
+                  <div class="kv"><strong>Как пришла к этому</strong><span>Собрала ключевые факты и выстроила подачу от простого к более сложному, без перегруза.</span></div>
+                </div>
+                <div class="portfolio-actions">
+                  <a
+                    class="btn"
+                    href="https://vk.com/wall-73059915_34695"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Смотреть работу
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card portfolio-card">
+              <div class="card-inner">
+                <div class="portfolio-top">
+                  <h3 class="portfolio-title">Тобольский многопрофильный техникум</h3>
+                  <span class="work-type">пост</span>
+                </div>
+                <div class="portfolio-body">
+                  <div class="kv"><strong>Кейс</strong><span>Базовый пост из жизни техникума</span></div>
+                  <div class="kv"><strong>Задача</strong><span>Передать событие и поддержать регулярную коммуникацию проекта.</span></div>
+                  <div class="kv"><strong>Что сделано</strong><span>Текст под ленту, заголовок, редактура и вычитка.</span></div>
+                  <div class="kv"><strong>Как пришла к этому</strong><span>Выделила главный факт и подала его коротко, чтобы пост легко читался с телефона.</span></div>
+                </div>
+                <div class="portfolio-actions">
+                  <a
+                    class="btn"
+                    href="https://vk.com/wall-73059915_34689"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Смотреть работу
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card portfolio-card">
+              <div class="card-inner">
+                <div class="portfolio-top">
+                  <h3 class="portfolio-title">Тобольский многопрофильный техникум</h3>
+                  <span class="work-type">пост</span>
+                </div>
+                <div class="portfolio-body">
+                  <div class="kv"><strong>Кейс</strong><span>Первый учебный день после каникул</span></div>
+                  <div class="kv"><strong>Задача</strong><span>Поддержать вовлеченность и показать событие через понятный рассказ.</span></div>
+                  <div class="kv"><strong>Что сделано</strong><span>Текст, структура, редактура под формат ленты.</span></div>
+                  <div class="kv"><strong>Как пришла к этому</strong><span>Собрала смысл в одном акценте и выровняла ритм, чтобы текст читался быстро.</span></div>
+                </div>
+                <div class="portfolio-actions">
+                  <a
+                    class="btn"
+                    href="https://vk.com/wall-73059915_34687"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Смотреть работу
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card portfolio-card">
+              <div class="card-inner">
+                <div class="portfolio-top">
+                  <h3 class="portfolio-title">Дети в кино</h3>
+                  <span class="work-type">пост</span>
+                </div>
+                <div class="portfolio-body">
+                  <div class="kv"><strong>Кейс</strong><span>Рассказываем детям про цифровые технологии в кино</span></div>
+                  <div class="kv"><strong>Задача</strong><span>Объяснить сложную тему простыми словами для детской аудитории.</span></div>
+                  <div class="kv"><strong>Что сделано</strong><span>Текст, примеры, адаптация тона, редактура.</span></div>
+                  <div class="kv"><strong>Как пришла к этому</strong><span>Сначала упростила термины, затем проверила, что каждое предложение работает на смысл и не перегружает.</span></div>
+                </div>
+                <div class="portfolio-actions">
+                  <a
+                    class="btn"
+                    href="https://vk.com/wall-226597407_416"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Смотреть работу
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card portfolio-card">
+              <div class="card-inner">
+                <div class="portfolio-top">
+                  <h3 class="portfolio-title">Дети в кино</h3>
+                  <span class="work-type">пост</span>
+                </div>
+                <div class="portfolio-body">
+                  <div class="kv"><strong>Кейс</strong><span>Рассказываем детям про значение цвета в фильмах</span></div>
+                  <div class="kv"><strong>Задача</strong><span>Показать смысл цвета через понятные примеры.</span></div>
+                  <div class="kv"><strong>Что сделано</strong><span>Структура, формулировки, редактура и вычитка.</span></div>
+                  <div class="kv"><strong>Как пришла к этому</strong><span>Собрала тезисы, проверила логику и оставила только то, что считывается быстро.</span></div>
+                </div>
+                <div class="portfolio-actions">
+                  <a
+                    class="btn"
+                    href="https://vk.com/wall-226597407_404"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Смотреть работу
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card portfolio-card">
+              <div class="card-inner">
+                <div class="portfolio-top">
+                  <h3 class="portfolio-title">Дети в кино</h3>
+                  <span class="work-type">пост</span>
+                </div>
+                <div class="portfolio-body">
+                  <div class="kv"><strong>Кейс</strong><span>С помощью ИИ разработала карточки участников проекта</span></div>
+                  <div class="kv"><strong>Задача</strong><span>Ускорить подготовку визуала и сохранить единый стиль.</span></div>
+                  <div class="kv"><strong>Что сделано</strong><span>Идея, тексты для карточек, использование ИИ для визуалов, редактура итоговых формулировок.</span></div>
+                  <div class="kv"><strong>Как пришла к этому</strong><span>Зафиксировала требования к стилю, собрала варианты и выбрала самые понятные и точные.</span></div>
+                </div>
+                <div class="portfolio-actions">
+                  <a
+                    class="btn"
+                    href="https://vk.com/wall-226597407_105"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Смотреть работу
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card portfolio-card">
+              <div class="card-inner">
+                <div class="portfolio-top">
+                  <h3 class="portfolio-title">Дети в кино</h3>
+                  <span class="work-type">пост</span>
+                </div>
+                <div class="portfolio-body">
+                  <div class="kv"><strong>Кейс</strong><span>Постоянная рубрика «Кинословарь»</span></div>
+                  <div class="kv"><strong>Задача</strong><span>Делать термины понятными и удерживать единый формат рубрики.</span></div>
+                  <div class="kv"><strong>Что сделано</strong><span>Тексты выпусков, структура, формулировки, редактура под повторяемый шаблон.</span></div>
+                  <div class="kv"><strong>Как пришла к этому</strong><span>Собрала шаблон рубрики и проверила, что каждый выпуск легко читается и дает пользу.</span></div>
+                </div>
+                <div class="portfolio-actions">
+                  <a
+                    class="btn"
+                    href="https://vk.com/wall-226597407_87"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Смотреть: выпуск 1
+                  </a>
+                  <a
+                    class="btn"
+                    href="https://vk.com/wall-226597407_336"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Смотреть: выпуск 2
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card portfolio-card">
+              <div class="card-inner">
+                <div class="portfolio-top">
+                  <h3 class="portfolio-title">Журнал proЛУЧШЕЕ</h3>
+                  <span class="work-type">статья</span>
+                </div>
+                <div class="portfolio-body">
+                  <div class="kv"><strong>Тема</strong><span>«Почему современный герой плачет, а не рубит головы драконам?»</span></div>
+                  <div class="kv"><strong>Задача</strong><span>Раскрыть тему через понятную структуру и аккуратные смысловые акценты.</span></div>
+                  <div class="kv"><strong>Что сделано</strong><span>Структура материала, редактура, вычитка, выравнивание стиля.</span></div>
+                  <div class="kv"><strong>Как пришла к этому</strong><span>Собрала тезисы, усилила переходы и проверила, что читателю легко следовать по логике.</span></div>
+                </div>
+                <div class="portfolio-actions">
+                  <a
+                    class="btn"
+                    href="https://vk.com/photo-30580084_457308548"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Смотреть работу
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card portfolio-card">
+              <div class="card-inner">
+                <div class="portfolio-top">
+                  <h3 class="portfolio-title">Журнал proЛУЧШЕЕ</h3>
+                  <span class="work-type">статья</span>
+                </div>
+                <div class="portfolio-body">
+                  <div class="kv"><strong>Тема</strong><span>«Внутри убийцы»</span></div>
+                  <div class="kv"><strong>Задача</strong><span>Сделать обзор понятным и читабельным, удержать тон рубрики.</span></div>
+                  <div class="kv"><strong>Что сделано</strong><span>Редактура, структура, формулировки, вычитка.</span></div>
+                  <div class="kv"><strong>Как пришла к этому</strong><span>Собрала главные мысли в короткие блоки и проверила, что текст читается на одном дыхании.</span></div>
+                </div>
+                <div class="portfolio-actions">
+                  <a
+                    class="btn"
+                    href="https://vk.com/photo-30580084_457306532"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Смотреть работу
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="section" id="education" aria-label="Образование и развитие">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Образование и развитие</h2>
+            <p class="section-note">База и постоянное развитие: курсы, книги, рассылки</p>
+          </div>
+
+          <div class="split">
+            <article class="card list-card">
+              <div class="card-inner">
+                <h3>Образование</h3>
+                <p style="margin: 10px 0 0; color: var(--muted); max-width: 70ch">
+                  Тюменский государственный университет, Тюмень. Бакалавр филологии, 2024. Специализация: отечественная
+                  филология. Диплом на кафедре русской литературы.
+                </p>
+              </div>
+            </article>
+
+            <article class="card list-card">
+              <div class="card-inner">
+                <h3>Курсы</h3>
+                <p style="margin: 10px 0 0; color: var(--muted); max-width: 70ch">
+                  «Путь в UX-редактуру: от копирайтера к продуктовой команде» — редакция «Рыба». «Прототипы в Figma» —
+                  агентство «Сделаем». «Научим редактировать» — агентство «Сделаем».
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <article class="card list-card" style="margin-top: 14px">
+            <div class="card-inner">
+              <h3>Профессиональное развитие</h3>
+              <p style="margin: 10px 0 0; color: var(--muted); max-width: 92ch">
+                «Пиши, сокращай 2025» — Ильяхов, Сарычева. «Этой кнопке нужен текст» — Егереев. «Большая книга о соцсетях» —
+                Ильяхов, Скрябин. «Взлом креатива» — Майкл Микалко. «Логический анализ текста» — рассылка «Что почитать редактору».
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="soft" aria-label="Софт-скиллы">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Софт-скиллы</h2>
+            <p class="section-note">То, как я работаю в команде и с задачами</p>
+          </div>
+
+          <div class="card">
+            <div class="card-inner">
+              <div class="tag-cloud" aria-label="Список софт-скиллов">
+                <span class="tag">Эмпатия к пользователю</span>
+                <span class="tag">Коммуникация без конфликта</span>
+                <span class="tag">Системность</span>
+                <span class="tag">Ответственность за результат</span>
+                <span class="tag">Быстрая обучаемость</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta" id="contacts" aria-label="Контакты">
+        <div class="container">
+          <div class="cta-box">
+            <div class="cta-inner">
+              <div>
+                <h2>Обсудим проект?</h2>
+                <p>
+                  Готова подключиться к редакторским, контентным и UX-задачам на фрилансе или удаленной проектной работе.
+                </p>
+                <div class="badge-row" style="margin-top: 14px">
+                  <span class="badge"><span class="mini" aria-hidden="true"></span>фриланс</span>
+                  <span class="badge"><span class="mini" aria-hidden="true"></span>удаленно</span>
+                  <span class="badge"><span class="mini" aria-hidden="true"></span>проектная работа</span>
+                </div>
+              </div>
+
+              <div class="cta-actions">
+                <div class="contact-grid" aria-label="Контакты">
+                  <div><strong style="color: var(--text)">Телефон:</strong> +7 982 204-32-14</div>
+                  <div>
+                    <strong style="color: var(--text)">Email:</strong>
+                    <a href="mailto:zharkovaa_al@mail.ru" style="border-bottom: 1px solid rgba(95, 42, 110, 0.18)">
+                      zharkovaa_al@mail.ru
+                    </a>
+                  </div>
+                  <div><strong style="color: var(--text)">Город:</strong> Тюмень</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer role="contentinfo">
+        <div class="container">
+          <div class="foot">
+            <span>© <span id="y"></span> Жаркова Александра Андреевна</span>
+            <span>Редактор / копирайтер / UX-редактор</span>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <script>
+      (function () {
+        const year = document.getElementById("y");
+        if (year) year.textContent = String(new Date().getFullYear());
+
+        const nav = document.querySelector(".primary-nav");
+        const toggle = document.querySelector("[data-nav-toggle]");
+        const links = document.getElementById("navLinks");
+
+        function setNavOpen(isOpen) {
+          if (!nav || !toggle) return;
+          nav.dataset.open = isOpen ? "true" : "false";
+          toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        }
+
+        if (toggle && nav && links) {
+          toggle.addEventListener("click", () => setNavOpen(nav.dataset.open !== "true"));
+          links.addEventListener("click", (e) => {
+            const t = e.target;
+            if (t && t.tagName === "A") setNavOpen(false);
+          });
+          document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape") setNavOpen(false);
+          });
+          document.addEventListener("click", (e) => {
+            if (window.matchMedia("(max-width: 720px)").matches) {
+              const target = e.target;
+              if (!target) return;
+              const insideNav = nav.contains(target);
+              const insideToggle = toggle.contains(target);
+              if (!insideNav && !insideToggle) setNavOpen(false);
+            }
+          });
+        }
+
+        document.querySelectorAll("[data-photo] img").forEach((img) => {
+          const host = img.closest("[data-photo]");
+          if (!host) return;
+          const markMissing = () => (host.dataset.missing = "true");
+          const markOk = () => delete host.dataset.missing;
+
+          if (img.complete && img.naturalWidth > 0) markOk();
+          else if (img.complete) markMissing();
+
+          img.addEventListener("error", markMissing);
+          img.addEventListener("load", markOk);
+        });
+
+        // Типографика: убираем висячие предлоги (неразрывный пробел)
+        const shortWords = ["в", "к", "с", "у", "о", "а", "и", "я", "на", "по", "за", "из", "от", "до", "об"];
+        const re = new RegExp(`(^|[\\s\\u00A0])(${shortWords.join("|")})\\s+`, "gmi");
+        const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null);
+        const textNodes = [];
+        while (walker.nextNode()) textNodes.push(walker.currentNode);
+        textNodes.forEach((n) => {
+          const p = n.parentElement;
+          if (!p) return;
+          const tag = p.tagName;
+          if (tag === "SCRIPT" || tag === "STYLE" || tag === "NOSCRIPT") return;
+          const t = n.nodeValue;
+          if (!t) return;
+          const next = t.replace(re, (m, p1, p2) => `${p1}${p2}\u00A0`);
+          if (next !== t) n.nodeValue = next;
+        });
+      })();
+    </script>
+  </body>
+</html>

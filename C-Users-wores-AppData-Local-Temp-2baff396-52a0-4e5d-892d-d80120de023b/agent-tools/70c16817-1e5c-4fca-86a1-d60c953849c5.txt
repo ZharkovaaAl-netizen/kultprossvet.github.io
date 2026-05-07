@@ -1,0 +1,568 @@
+pwsh : ��� "pwsh" �� �ᯮ����� ��� ��� ���������, �㭪樨, 䠩�� �業��� ��� �믮��塞�� �ணࠬ��. �஢���� �ࠢ��
+쭮��� ����ᠭ�� �����, � ⠪�� ����稥 � �ࠢ��쭮��� ���, ��᫥ 祣� ������ ������.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:7 ����:1
++ pwsh -NoProfile -Command "Get-Location | Select-Object -ExpandPropert ...
++ ~~~~
+    + CategoryInfo          : ObjectNotFound: (pwsh:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : ��⮪ �� ������㯥� ��� �⥭��.
+C:\Users\wores\AppData\Local\Temp\ps-script-0f211d61-267a-4776-9f2b-6be923ace8bd.ps1:19 ����:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\wores\...db8cd9e011e.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
